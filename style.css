@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:-apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(-45deg,#000000,#1c1c1e,#2c2c2e,#000000);
+    background-size:400% 400%;
+    animation: gradient 15s ease infinite;
+    color:white;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.app{
+    width:360px;
+    max-width:95%;
+    text-align:center;
+}
+
+h2{
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.ring-container{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.progress-ring circle{
+    fill:transparent;
+    stroke-width:8;
+    transform: rotate(-90deg);
+    transform-origin:50% 50%;
+}
+
+.ring-bg{
+    stroke:#2c2c2e;
+}
+
+.ring-progress{
+    stroke:#30d158;
+    stroke-linecap:round;
+    stroke-dasharray: 691;
+    stroke-dashoffset: 691;
+    transition: stroke-dashoffset 0.05s linear;
+}
+
+.time-display{
+    position:absolute;
+    font-size:32px;
+    font-weight:600;
+}
+
+.buttons{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:50px;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+button:active{
+    transform:scale(0.95);
+}
+
+.primary{ background:#30d158; color:black; }
+.secondary{ background:#3a3a3c; color:white; }
+.danger{ background:#ff453a; color:white; }
+
+.laps{
+    margin-top:20px;
+    max-height:150px;
+    overflow-y:auto;
+    text-align:left;
+    font-size:14px;
+}
+
+.laps div{
+    padding:6px 0;
+    border-bottom:1px solid #2c2c2e;
+}
